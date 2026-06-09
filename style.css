@@ -1,0 +1,219 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #e0f2f3;
+}
+.navbar{
+    background-color: #333;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 15px 30px;
+}
+.navbar a{
+    color: white;
+    text-decoration: none;
+    margin-right: 25px;
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+}
+.testimonial{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 80px;
+    background-color: #0a130cb9;
+}
+.content{
+    width: 50%;
+}
+.content h1{
+    font-size: 48px;
+    color: #080808;
+    margin-bottom: 20px;
+}
+
+.content p{
+    font-size: 20px;
+    color:white;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+.btn{
+    color: black;
+    border: none;
+    padding: 12px 25px;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.testimonial img{
+    width: 450px;
+    max-width: 100%;
+    border-radius: 10px;
+}
+.head{
+    text-align: center;
+    margin: 30px 0;
+    font-size: 36px;
+}
+
+.services{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.services section{
+    width: 300px;
+    background-color: #020a0f36;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(62, 119, 172, 0.1);
+    text-align: center;
+}
+.services section:hover{
+    transform: scale(1.1);
+}
+.head{
+    text-align: center;
+    margin: 30px 0;
+    font-size: 36px;
+}
+
+.Pricing{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.Pricing section{
+    width: 300px;
+    background-color: #0eb94736;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(62, 119, 172, 0.1);
+    text-align: center;
+}
+.Pricing section:hover{
+    transform: scale(1.1);
+}
+.testimonials{
+    width:90%;
+    margin:60px auto;
+    text-align:center;
+    
+}
+
+.testimonials h2{
+    font-size:32px;
+    margin-bottom:30px;
+    color:#222;
+}
+
+.testimonial-container{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:#8585ee;
+    width:280px;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+.card img{
+    width:80px;
+    height:80px;
+    border-radius:50%;
+    object-fit:cover;
+    border:3px solid #007bff;
+    margin-bottom:15px;
+}
+.faq{
+    width: 80%;
+    margin: 50px auto;
+}
+
+.faq h2{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.faq details{
+    background: #f5f5f5;
+    margin-bottom: 10px;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.faq summary{
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.faq p{
+    margin-top: 10px;
+    color: #555;
+}
+.form{
+    width: 500px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: #f5f5f5;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.form label{
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+.form input,
+.form textarea{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.form textarea{
+    height: 120px;
+    resize: none;
+}
+
+.form button{
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.form button:hover{
+    background-color: #0056b3;
+}
+footer{
+    background-color: #333;
+    text-align: center;
+    padding: 15px 30px;
+    color: white;
+}
